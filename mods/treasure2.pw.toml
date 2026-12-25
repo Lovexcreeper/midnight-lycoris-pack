@@ -1,0 +1,13 @@
+name = "Treasure2"
+filename = "treasure2-1.12.2-2.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "506b201e3deb22df0d2dd64301116b8f5cc0a277"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9201610
+project-id = 289760

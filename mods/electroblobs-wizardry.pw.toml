@@ -1,0 +1,13 @@
+name = "Electroblob's Wizardry"
+filename = "ElectroblobsWizardry-4.3.19.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "21fe1357a056e468b01b420f37c1edeaa8c03ba6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8320066
+project-id = 265642

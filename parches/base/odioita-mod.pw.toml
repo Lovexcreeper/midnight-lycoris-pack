@@ -1,0 +1,13 @@
+name = "Odioita Mod! 1.12.2 [Discontinued]"
+filename = "Odioita-mod-1.4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "07f4fc55de0874001812284ca237e2c471f2ad68"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2586457
+project-id = 293617

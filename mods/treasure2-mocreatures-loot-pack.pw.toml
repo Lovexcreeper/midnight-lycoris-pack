@@ -1,0 +1,13 @@
+name = "Treasure2: Mo'Creatures Loot Pack"
+filename = "Treasure2MoCreaturesLP-mc1.12.2-f14.23.5.2859-v2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e95c4d62202d2dd600ec2dab7bcb0d14f6a344ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3873841
+project-id = 428411

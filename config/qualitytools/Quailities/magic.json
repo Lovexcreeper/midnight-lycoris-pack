@@ -1,0 +1,93 @@
+{
+    "comment": "There aren't any magic weapons by default, but you can add the items yourself here. For more info about how to edit this file and add more files, visit https://bitbucket.org/Tmtravlr/qualitytools/wiki/Home [Midnight Lycoris 2026-12-20: sin \"normal\", reparto 50/48/2, armas de mods agregadas] [x3 efectos, velocidad x2]",
+    "slot": [
+        "mainhand",
+        "offhand"
+    ],
+    "whitelist": [
+        {
+            "class": "ItemWand"
+        },
+        {
+            "class": "ItemStaff"
+        },
+        {
+            "class": "ItemDrainStaff"
+        },
+        {
+            "class": "ItemStaffFire"
+        },
+        {
+            "class": "ItemStaffHealing"
+        },
+        {
+            "class": "ItemStaffPoison"
+        },
+        {
+            "class": "ItemStaffThunder"
+        },
+        {
+            "class": "ItemStaffVampiric"
+        },
+        {
+            "class": "ItemStaffWind"
+        },
+        {
+            "class": "ItemStaffSpider"
+        },
+        {
+            "class": "ItemStaffGun"
+        }
+    ],
+    "blacklist": [],
+    "qualities": [
+        {
+            "name": "quality.inept.name",
+            "color": "dark_gray",
+            "weight": 167,
+            "attributes": [
+                {
+                    "name": "potioncore.magicDamage",
+                    "amount": -0.45,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.ineffective.name",
+            "color": "red",
+            "weight": 333,
+            "attributes": [
+                {
+                    "name": "potioncore.magicDamage",
+                    "amount": -0.15,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.enhancing.name",
+            "color": "blue",
+            "weight": 480,
+            "attributes": [
+                {
+                    "name": "potioncore.magicDamage",
+                    "amount": 0.15,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.mystical.name",
+            "color": "aqua",
+            "weight": 20,
+            "attributes": [
+                {
+                    "name": "potioncore.magicDamage",
+                    "amount": 0.3,
+                    "operation": 2
+                }
+            ]
+        }
+    ]
+}

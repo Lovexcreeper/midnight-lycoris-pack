@@ -1,0 +1,41 @@
+{
+    "components": [
+        {
+            "cachedName": "LWJGL 3",
+            "cachedVersion": "3.4.3",
+            "dependencyOnly": true,
+            "uid": "org.lwjgl",
+            "version": "2.9.4-nightly-20150209"
+        },
+        {
+            "cachedName": "Minecraft",
+            "cachedRequires": [
+                {
+                    "suggests": "2.9.4-nightly-20150209",
+                    "uid": "org.lwjgl"
+                }
+            ],
+            "cachedVersion": "1.12.2",
+            "important": true,
+            "uid": "net.minecraft",
+            "version": "1.12.2"
+        },
+        {
+            "cachedName": "Cleanroom",
+            "cachedRequires": [
+                {
+                    "equals": "1.12.2",
+                    "uid": "net.minecraft"
+                },
+                {
+                    "equals": "3.4.3",
+                    "uid": "org.lwjgl"
+                }
+            ],
+            "cachedVersion": "0.7.14-alpha",
+            "uid": "net.minecraftforge",
+            "version": "14.23.5.2859"
+        }
+    ],
+    "formatVersion": 1
+}

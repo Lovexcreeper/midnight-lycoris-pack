@@ -1,0 +1,13 @@
+name = "GottschCore"
+filename = "gottschcore-1.12.2-1.15.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b5f753ed446b2696ca46a269e5889db5213297e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9262990
+project-id = 272450

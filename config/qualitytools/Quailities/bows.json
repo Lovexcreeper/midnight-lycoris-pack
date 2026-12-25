@@ -1,0 +1,82 @@
+{
+    "comment": "These qualities will apply for bows, and possibly for guns from other mods if they extend the vanilla bow class. For more info about how to edit this file and add more files, visit https://bitbucket.org/Tmtravlr/qualitytools/wiki/Home [Midnight Lycoris 2026-12-20: sin \"normal\", reparto 50/48/2, armas de mods agregadas] [x3 efectos, velocidad x2]",
+    "slot": [
+        "mainhand",
+        "offhand"
+    ],
+    "whitelist": [
+        {
+            "class": "ItemBow"
+        },
+        {
+            "class": "BowCore"
+        },
+        {
+            "class": "ItemSimpleCrossbow"
+        },
+        {
+            "class": "ItemDoubleCrossbow"
+        },
+        {
+            "class": "ItemTechCrossbow"
+        },
+        {
+            "class": "ItemElectricBow"
+        }
+    ],
+    "blacklist": [
+        {
+            "class": "ProjectileCore"
+        }
+    ],
+    "qualities": [
+        {
+            "name": "quality.cracked.name",
+            "color": "dark_gray",
+            "weight": 167,
+            "attributes": [
+                {
+                    "name": "potioncore.projectileDamage",
+                    "amount": -0.45,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.clumsy.name",
+            "color": "red",
+            "weight": 333,
+            "attributes": [
+                {
+                    "name": "potioncore.projectileDamage",
+                    "amount": -0.15,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.light.name",
+            "color": "blue",
+            "weight": 480,
+            "attributes": [
+                {
+                    "name": "potioncore.projectileDamage",
+                    "amount": 0.15,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.powerful.name",
+            "color": "aqua",
+            "weight": 20,
+            "attributes": [
+                {
+                    "name": "potioncore.projectileDamage",
+                    "amount": 0.3,
+                    "operation": 2
+                }
+            ]
+        }
+    ]
+}

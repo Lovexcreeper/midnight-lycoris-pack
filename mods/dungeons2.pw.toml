@@ -1,0 +1,13 @@
+name = "Dungeons2"
+filename = "dungeons2-1.12.2-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3025b70daabf5425eb55b1af77712e344d35dad7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9263148
+project-id = 273362

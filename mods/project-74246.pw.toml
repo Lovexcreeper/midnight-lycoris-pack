@@ -1,0 +1,13 @@
+name = "Doomlike Dungeons"
+filename = "dldungeonsjbg-1.14.17-MC1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "863f50654163be4e657fd0a546f1dea5fd324296"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8122642
+project-id = 74246

@@ -1,0 +1,69 @@
+[
+  {
+    "mod": "minecraft",
+    "hostile": true,
+    "spawner": false,
+    "mincount": { "amount": 20, "mod": "minecraft", "hostile": true, "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "grimoireofgaia",
+    "spawner": false,
+    "mincount": { "amount": 10, "mod": "grimoireofgaia", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "lycanitesmobs",
+    "spawner": false,
+    "mincount": { "amount": 10, "mod": "lycanitesmobs", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "mocreatures",
+    "spawner": false,
+    "mincount": { "amount": 14, "mod": "mocreatures", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "vampirism",
+    "spawner": false,
+    "mincount": { "amount": 8, "mod": "vampirism", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "abyssalcraft",
+    "spawner": false,
+    "mincount": { "amount": 8, "mod": "abyssalcraft", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "fossil",
+    "spawner": false,
+    "mincount": { "amount": 8, "mod": "fossil", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "exoticbirds",
+    "spawner": false,
+    "mincount": { "amount": 8, "mod": "exoticbirds", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "mowziesmobs",
+    "spawner": false,
+    "mincount": { "amount": 6, "mod": "mowziesmobs", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "muchmorespiders",
+    "spawner": false,
+    "mincount": { "amount": 6, "mod": "muchmorespiders", "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mod": "iceandfire",
+    "spawner": false,
+    "mincount": { "amount": 6, "mod": "iceandfire", "perplayer": true },
+    "result": "deny"
+  }
+]

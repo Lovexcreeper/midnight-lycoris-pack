@@ -1,0 +1,13 @@
+name = "Much More Spiders Reborn"
+filename = "mmsr-1.0.2-1.12.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zpTd4oYU/versions/zUTroc8J/mmsr-1.0.2-1.12.2.jar"
+hash-format = "sha512"
+hash = "74296f869abeea71890fbb5e9fda88cff92b958c0b0662051fb3ad8466d0cf5564db75199570a97ac0ac3e2c734000cabc05dadc93c939ff779dceba5ef379ee"
+
+[update]
+[update.modrinth]
+mod-id = "zpTd4oYU"
+version = "zUTroc8J"

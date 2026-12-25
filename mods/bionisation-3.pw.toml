@@ -1,0 +1,13 @@
+name = "Bionisation 3"
+filename = "bionisation3-1.0.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e8002f04910fe4722e42c724217d0985c2f4f086"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2750836
+project-id = 288950

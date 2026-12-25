@@ -1,0 +1,13 @@
+name = "Scalar"
+filename = "scalar-3.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5b3fcb7a6f0d1f6da67caec3739a1964a6ded5e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9145663
+project-id = 1012168

@@ -1,0 +1,391 @@
+{
+    "comment": "These qualities will apply for all basic weapons and tools, including swords, pickaxes, axes, shovels, hoes, and shears! For more info about how to edit this file and add more files, visit https://bitbucket.org/Tmtravlr/qualitytools/wiki/Home [Midnight Lycoris 2026-12-20: sin \"normal\", reparto 50/48/2, armas de mods agregadas] [x3 efectos, velocidad x2]",
+    "slot": "mainhand",
+    "whitelist": [
+        {
+            "class": "ItemTool"
+        },
+        {
+            "class": "ItemHoe"
+        },
+        {
+            "class": "ItemShears"
+        },
+        {
+            "class": "ItemSword"
+        },
+        {
+            "class": "ToolCore"
+        },
+        {
+            "class": "MoCItemWeapon"
+        },
+        {
+            "class": "MoCItemWhip"
+        },
+        {
+            "class": "ItemOgreHammer"
+        },
+        {
+            "class": "VampirismItemWeapon"
+        },
+        {
+            "class": "SimpleHunterSword"
+        },
+        {
+            "class": "ItemHunterAxe"
+        },
+        {
+            "class": "ItemValkyrieLance"
+        },
+        {
+            "class": "ItemLightningKnife"
+        },
+        {
+            "class": "ItemTideTrident"
+        },
+        {
+            "class": "ItemDeathwormGauntlet"
+        },
+        {
+            "class": "ItemFishingSpear"
+        },
+        {
+            "class": "ItemSickle"
+        },
+        {
+            "class": "ItemEquipment"
+        },
+        {
+            "class": "ItemWeaponFan"
+        },
+        {
+            "class": "ItemWeaponFanFire"
+        },
+        {
+            "class": "ItemWeaponFanIce"
+        },
+        {
+            "class": "ItemLightningHammer"
+        },
+        {
+            "class": "ItemMusketKnife"
+        },
+        {
+            "class": "Dagger"
+        },
+        {
+            "class": "Hammer"
+        },
+        {
+            "class": "ItemBattleAxe"
+        }
+    ],
+    "blacklist": [
+        {
+            "class": "ProjectileCore"
+        },
+        {
+            "class": "BowCore"
+        },
+        {
+            "class": "ItemEquipmentPart"
+        }
+    ],
+    "qualities": [
+        {
+            "name": "quality.worthless.name",
+            "color": "dark_red",
+            "weight": 71,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": -0.3,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": -0.3,
+                    "operation": 2
+                },
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": -0.3,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.reachDistance",
+                    "amount": -3,
+                    "operation": 0
+                }
+            ]
+        },
+        {
+            "name": "quality.broken.name",
+            "color": "dark_gray",
+            "weight": 71,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": -0.45,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.bulky.name",
+            "color": "dark_gray",
+            "weight": 71,
+            "attributes": [
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": -0.45,
+                    "operation": 2
+                },
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": -0.45,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.rusted.name",
+            "color": "red",
+            "weight": 71,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": -0.3,
+                    "operation": 2
+                },
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": -0.3,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.clumsy.name",
+            "color": "red",
+            "weight": 71,
+            "attributes": [
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": -0.15,
+                    "operation": 2
+                },
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": -0.15,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.chipped.name",
+            "color": "red",
+            "weight": 71,
+            "attributes": [
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": -0.15,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.attackDamage",
+                    "amount": -0.15,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.short.name",
+            "color": "red",
+            "weight": 71,
+            "attributes": [
+                {
+                    "name": "generic.reachDistance",
+                    "amount": -3,
+                    "operation": 0
+                }
+            ]
+        },
+        {
+            "name": "quality.broad.name",
+            "color": "yellow",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": 0.3,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": -0.15,
+                    "operation": 2
+                },
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": -0.15,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.thin.name",
+            "color": "yellow",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": -0.15,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": 0.3,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.pokey.name",
+            "color": "yellow",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": 0.15,
+                    "operation": 2
+                },
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": -0.3,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.vicious.name",
+            "color": "yellow",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": 0.45,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.reachDistance",
+                    "amount": -1.5,
+                    "operation": 0
+                }
+            ]
+        },
+        {
+            "name": "quality.long.name",
+            "color": "blue",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.reachDistance",
+                    "amount": 1.5,
+                    "operation": 0
+                }
+            ]
+        },
+        {
+            "name": "quality.sharp.name",
+            "color": "blue",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": 0.3,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.keen.name",
+            "color": "blue",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": 0.3,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": 0.3,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.graceful.name",
+            "color": "aqua",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": 0.45,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": 0.45,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.sweeping.name",
+            "color": "aqua",
+            "weight": 53,
+            "attributes": [
+                {
+                    "name": "generic.reachDistance",
+                    "amount": 1.5,
+                    "operation": 0
+                },
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": 0.6,
+                    "operation": 2
+                }
+            ]
+        },
+        {
+            "name": "quality.legendary.name",
+            "color": "light_purple",
+            "weight": 20,
+            "attributes": [
+                {
+                    "name": "generic.attackDamage",
+                    "amount": 0.45,
+                    "operation": 2
+                },
+                {
+                    "name": "potioncore.digSpeed",
+                    "amount": 0.3,
+                    "operation": 2
+                },
+                {
+                    "name": "generic.reachDistance",
+                    "amount": 1.5,
+                    "operation": 0
+                },
+                {
+                    "name": "generic.attackSpeed",
+                    "amount": 0.3,
+                    "operation": 2
+                }
+            ]
+        }
+    ]
+}
