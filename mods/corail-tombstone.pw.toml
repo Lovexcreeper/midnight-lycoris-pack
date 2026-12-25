@@ -1,0 +1,13 @@
+name = "Corail Tombstone"
+filename = "tombstone-1.12.2-4.8.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YT5K34AB/versions/px9I5hub/tombstone-1.12.2-4.8.1.jar"
+hash-format = "sha512"
+hash = "85aa1d99deef78a23a297e593c9c282ae1b5b97bd60108aa334f1692b68afc09ec31e12858ededa9dc279a060d5d1e2a35691e635435b2f3451d20a504d315e3"
+
+[update]
+[update.modrinth]
+mod-id = "YT5K34AB"
+version = "px9I5hub"

@@ -1,12 +1,12 @@
 name = "Midnight Lycoris"
 author = "Lovexcreeper"
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d360c74d2ad84a0072397cf336a190e42680962d43ab95b0b4925c46c0e36db0"
+hash = "7559b2800372fc6ae8ed5df7250538492150e5aef15412e38f1008d155b5c0ec"
 
 [versions]
 forge = "14.23.5.2859"

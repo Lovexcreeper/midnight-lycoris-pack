@@ -5824,6 +5824,10 @@ file = "mods/Bloodmoon-CleanroomFix.jar"
 hash = "75e9e31c7dd66cb969299782c05d4ee560972de751c0e52c40263e96ac6e8d44"
 
 [[files]]
+file = "mods/DungeonTactics-1.12.2-0.16.9.jar"
+hash = "a8b9d2e7645ff66ade494c4e5c47f541db775f8de6cdb5db5fbb5fef80737287"
+
+[[files]]
 file = "mods/LycorisFixes.jar"
 hash = "62f586edd833217846028f559480d3b1d69a1de73e4ca7f466b49055ea336103"
 
@@ -5983,6 +5987,11 @@ hash = "197949c14af1c110c380e62e1cbd735fcb46927a95e6b9d6bc8435646632870d"
 metafile = true
 
 [[files]]
+file = "mods/corail-tombstone.pw.toml"
+hash = "3d00091c7eee5cb634b800e9d9c08c43e9d4d8e8ff90f3ea345385e7f233ba5f"
+metafile = true
+
+[[files]]
 file = "mods/coralreef.pw.toml"
 hash = "d3c4aa1f0516560421d843de606d1a4e5c2a5f4c26d057c41a5b1c4e37a891e9"
 metafile = true
@@ -6005,11 +6014,6 @@ metafile = true
 [[files]]
 file = "mods/decocraft.pw.toml"
 hash = "4beb19d1f2925cfd7a6519f4e3b49eeb6d4b7b6dba44ce8d5d658f03b1d9458b"
-metafile = true
-
-[[files]]
-file = "mods/dungeon-tactics.pw.toml"
-hash = "1ea6ebdbfd57e243a52140a67d8388cc941c08bf6258dfb41368b0048de27efa"
 metafile = true
 
 [[files]]
@@ -6418,11 +6422,6 @@ hash = "a85b43befe23472659f8a4913a633f54634929a6a476562010b69f30d7c55cfa"
 metafile = true
 
 [[files]]
-file = "parches/base/corail-tombstone.pw.toml"
-hash = "5cb0bece8f63005786cf1a6ca3f7d8bc4fdf306e8938cc361d3a5e12c6fd3fa9"
-metafile = true
-
-[[files]]
 file = "parches/base/mo-creatures.pw.toml"
 hash = "d68273cff7c4693272ec4553b487191add028710211797b6446625afa477270f"
 metafile = true
@@ -6460,10 +6459,6 @@ hash = "05f6ae9c0503f1f3c9aa9a3729657d814d44d84b3f495bdcacef4c31a436dbcc"
 [[files]]
 file = "parches/odioita.parche"
 hash = "c032037a916311b3d6e91442f5925fc97a2ed29448779d502e9318e62d5e39ec"
-
-[[files]]
-file = "parches/tombstone.parche"
-hash = "675a63f56288b6c8f7124e69dd47c57283825697ef49f7f8bb8ae703a0f741d1"
 
 [[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
